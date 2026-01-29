@@ -29,12 +29,14 @@ function getTurboRules() {
 
 const nextConfig = {
   reactStrictMode: true,
+  output: "export", // Crucial for GitHub Pages
   experimental: {
     turbo: {
       rules: getTurboRules(),
     },
   },
   images: {
+    unoptimized: true, // GitHub Pages doesn't support Next.js Image Optimization
     remotePatterns: [
       {
         protocol: "https",
